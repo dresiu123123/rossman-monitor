@@ -15,7 +15,47 @@ PRODUKTY = {
     },
     "By the Fireplace": {
         "url": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Maison-Margiela-Replica-By-the-Fireplace-woda-toaletowa-unisex-100-ml,2077049,13280"
+    }, 
+        "Swiss Arabian Incense": {
+        "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Swiss-Arabian-Incense-woda-perfumowana-unisex-50-ml,2111705,13279"
+    },
+
+    "Replica When the Rain Stops 30ml": {
+        "url": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Maison-Margiela-Replica-When-the-Rain-Stops-woda-toaletowa-dla-kobiet-30-ml,2092740,13267"
+    },
+
+    "Montale Arabians Tonka": {
+        "url": "https://www.rossmann.pl/Produkt/Wody-perfumowane/Montale-Arabians-Tonka-woda-perfumowana-unisex-100-ml,2121416,13279"
+    },
+
+    "Replica Jazz Club": {
+        "url": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Maison-Margiela-Replica-Jazz-Club-woda-toaletowa-dla-mezczyzn-100-ml,2076986,13274"
+    },
+
+    "Replica When the Rain Stops 100ml": {
+        "url": "https://www.rossmann.pl/Produkt/Wody-toaletowe/Maison-Margiela-Replica-When-the-Rain-Stops-woda-toaletowa-unisex-100-ml,2076989,13280"
+    },
+
+    "Swiss Arabian Patchouli 01": {
+        "url": "https://www.rossmann.pl/Produkt/Ekstrakty-perfum/Swiss-Arabian-Patchouli-01-ekstrakt-perfum-unisex-50-ml,2144668,19815"
+    },
+
+    "Francesca Bianchi The Black Knight": {
+        "url": "https://www.rossmann.pl/Produkt/Ekstrakty-perfum/Francesca-Bianchi-The-Black-Knight-ekstrakt-perfum-unisex-30-ml,2121409,19815"
+    },
+
+    "Francesca Bianchi The Dark Side": {
+        "url": "https://www.rossmann.pl/Produkt/Ekstrakty-perfum/Francesca-Bianchi-The-Dark-Side-ekstrakt-perfum-unisex-30-ml,2121408,19815"
+    },
+
+    "Francesca Bianchi Tyger Tyger": {
+        "url": "https://www.rossmann.pl/Produkt/Ekstrakty-perfum/Francesca-Bianchi-Tyger-Tyger-ekstrakt-perfum-unisex-30-ml,2121406,19815"
+    },
+
+    "Francesca Bianchi Under My Skin": {
+        "url": "https://www.rossmann.pl/Produkt/Ekstrakty-perfum/Francesca-Bianchi-Under-My-Skin-ekstrakt-perfum-unisex-30-ml,2121405,19815"
     }
+    
 }
 
 
